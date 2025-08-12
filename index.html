@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Software Seguro</title>
+  <style>
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .intro {
+      background-color: #ecf0f1;
+      padding: 15px;
+      border-left: 5px solid #0d6422;
+      margin-bottom: 30px;
+      border-radius: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background-color: #0d6422;
+      color: white;
+    }
+    td {
+      background-color: #fdfdfd;
+    }
+    .reflection {
+      background-color: #eaf2f8;
+      padding: 20px;
+      border-left: 5px solid #0d6422;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+    .conclusion {
+      background-color: #d5f5e3;
+      padding: 20px;
+      border-left: 5px solid #0d6422;
+      border-radius: 5px;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #0d6422;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .section {
+      padding: 30px;
+      margin: 20px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0d6422;
+    }
+    .highlight {
+      background-color: #eaf2f8;
+      padding: 10px;
+      border-left: 5px solid #0d6422;
+      margin-top: 10px;
+    }
+    .interactive {
+      margin-top: 20px;
+      text-align: center;
+    }
+    button {
+      background-color: #0d6422;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0d6422;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Construcción de Software Seguro</h1>
+  <p>Planificación, técnicas seguras y aplicación del modelo de amenazas</p>
+</header>
+
+<div class="section">
+  <h2>🧨 Problema</h2>
+  <div class="highlight">
+    Muchas aplicaciones son vulnerables porque no se construyen con técnicas seguras ni componentes confiables. Esto compromete su integridad durante el desarrollo e implementación al no tener en cuenta la seguridad en cada una de las etapas del ciclo del desarrollo de software.
+  </div>
+</div>
+
+<div class="section">
+  <h2>🔍 Análisis</h2>
+  <div class="highlight">
+    La falta de estandarización y repetibilidad en el desarrollo de software impide garantizar la seguridad. Es necesario aplicar prácticas de verificación y validación desde las fases iniciales con el fin de prevenir posibles fugas de seguridad y errores en el desarrollo.
+  </div>
+</div>
+
+<div class="section">
+  <h2>🛠️ Solución Técnica</h2>
+  <div class="highlight">
+    Utilizar componentes seguros, aplicar técnicas de construcción seguras y realizar pruebas rigurosas. Integrar herramientas como AWS KMS para proteger datos sensibles.
+  </div>
+</div>
+
+<div class="section">
+  <h2>🧠 Aplicación del Modelo de Amenazas</h2>
+  <div class="highlight">
+    Identificar posibles vectores de ataque, evaluar riesgos y aplicar controles de seguridad en cada fase del ciclo de vida del software.
+  </div>
+  <div class="interactive">
+    <button onclick="alert('Ejemplo: STRIDE aplicado a una API de autenticación')">Ver Ejemplo</button>
+  </div>
+</div>
+<div class="container">
+  <h1>Aplicación del Modelo STRIDE</h1>
+  <h2>Proyecto: API de Autenticación Segura</h2>
+
+  <div class="intro">
+    <p>Este mural evidencia cómo aplicar el modelo STRIDE en un proyecto real, utilizando componentes seguros y prácticas estandarizadas para garantizar la seguridad e integridad del software durante su implementación.</p>
+  </div>
+
+  <table>
+    <tr>
+      <th>Amenaza</th>
+      <th>Ejemplo</th>
+      <th>Mitigación</th>
+    </tr>
+    <tr>
+      <td>Spoofing</td>
+      <td>Suplantación de usuario en la API</td>
+      <td>Autenticación multifactor y tokens JWT</td>
+    </tr>
+    <tr>
+      <td>Tampering</td>
+      <td>Manipulación de parámetros HTTP</td>
+      <td>Validación de entradas y firmas con AWS KMS</td>
+    </tr>
+    <tr>
+      <td>Repudiation</td>
+      <td>Negación de acciones críticas</td>
+      <td>Auditoría con logs firmados y CloudTrail</td>
+    </tr>
+    <tr>
+      <td>Information Disclosure</td>
+      <td>Exposición de datos sensibles</td>
+      <td>Cifrado en tránsito y reposo con KMS</td>
+    </tr>
+    <tr>
+      <td>Denial of Service</td>
+      <td>Bloqueo de acceso por sobrecarga</td>
+      <td>Rate limiting, WAF y monitoreo</td>
+    </tr>
+    <tr>
+      <td>Elevation of Privilege</td>
+      <td>Acceso no autorizado a funciones críticas</td>
+      <td>Control de acceso por roles (RBAC)</td>
+    </tr>
+  </table>
+
+  <div class="reflection">
+    <strong>Importancia de la estandarización:</strong>
+    <p>Aplicar STRIDE permite estructurar el desarrollo bajo prácticas seguras y repetibles. Usar componentes como AWS KMS y validaciones robustas garantiza software resiliente y confiable.</p>
+  </div>
+
+  <div class="conclusion">
+    <strong>Conclusión:</strong>
+    <p>La planificación segura, el uso de componentes confiables y la verificación continua permiten construir aplicaciones que resisten amenazas reales. Este enfoque estandarizado es clave para proteger la integridad del software moderno.</p>
+  </div>
+</div>
+</body>
+</html>

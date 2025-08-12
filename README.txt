@@ -1,0 +1,1 @@
+**Descargar archivo de index.html y abrirlo en un navegador**
